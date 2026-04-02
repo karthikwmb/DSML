@@ -1,0 +1,36 @@
+Project Status Meeting - March 28, 2026
+Attendees: Vivek, John, Sarah, Alice, Tom
+
+Vivek: Good morning everyone. Let's start with a quick status update on the platform migration project. John, can you go first?
+
+John: Sure. The backend API migration is about 70% complete. I will finalize the remaining endpoints by Friday. There's a risk that the legacy database connector might not be compatible with the new ORM layer, which could delay us by a week.
+
+Sarah: On the frontend side, the new dashboard UI is ready for review. I need to prepare the user acceptance testing scripts by next week. Also, I have a concern — the design team hasn't confirmed the final color scheme yet, so that's a blocker for the landing page.
+
+Vivek: Good point. Sarah, can you follow up with the design team today and get confirmation? That's urgent.
+
+Sarah: Will do. I will follow up with them by end of day.
+
+Alice: For the data pipeline, I need to set up the staging environment before we can run integration tests. Tom, will you help me with the infrastructure setup?
+
+Tom: Yes, I will schedule a session with Alice tomorrow to prepare the staging servers. I also need to review the CI/CD pipeline configuration — there's a risk that our current deployment scripts won't work with the new Kubernetes cluster.
+
+Vivek: That's critical. Tom, please make that review a high priority and complete it by Wednesday. Is there anything else blocking us?
+
+John: One open question — are we using the new authentication service or the old one? That's still unclear and pending a decision from the security team.
+
+Alice: Also, who is responsible for the load testing? That's still undecided.
+
+Vivek: I will action that. I'll assign the load testing to David once he's back from leave. John, you should also prepare a rollback plan in case the migration has issues. That's urgent given our timeline.
+
+Sarah: I need to submit the accessibility audit report by Thursday. Should I schedule a review meeting for that?
+
+Vivek: Yes, please schedule that review for Wednesday afternoon. Tom, can you also set up monitoring dashboards before the go-live date?
+
+Tom: I will set up the monitoring dashboards by next week. But I need access to the production logging service — who should I follow up with about that?
+
+Vivek: Follow up with the DevOps team. Alright, let's summarize. We have a lot of action items. Let's make sure we complete everything before the April 5th deadline. Any final questions?
+
+John: What's the contingency plan if the database migration fails? That's still an open question.
+
+Vivek: Good point. Let's discuss that offline. Meeting adjourned.
